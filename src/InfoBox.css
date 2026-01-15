@@ -1,0 +1,26 @@
+.InfoBox {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    padding: 0 15px;
+}
+
+.cardContainer {
+    transition: transform 0.3s ease-in-out;
+}
+
+.cardContainer:hover {
+    transform: scale(1.02);
+}
+
+.InfoBox p {
+    border-bottom: 1px solid #f0f0f0;
+    margin: 8px 0;
+    font-size: 0.95rem;
+    color: #1e293b
+}
+
+.MuiCard-root {
+    border-radius: 20px !important;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2) !important;
+}

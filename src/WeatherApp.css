@@ -1,0 +1,30 @@
+.WeatherApp {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    width: 90%;
+    max-width: 500px;
+    min-height: 100vh;
+    margin: 20px auto;
+    border-radius: 15px;
+    overflow: hidden;
+
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+
+@media (max-width) {
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .WeatherApp {
+        margin-top: 30px auto;
+        padding: 15px;
+    }
+}
